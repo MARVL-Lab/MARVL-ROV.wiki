@@ -100,7 +100,6 @@ what the robot will need and what you, as the user, will need.
 
     * Buoyancy Foam Configurations in SUTD Pool / One 15 Marina, Sentosa 
 
-[[/images/docs2_html_16a13448961dd5cd.png]]
 
     * Chlorinated water Configurations vs Saltwater Configurations
 
