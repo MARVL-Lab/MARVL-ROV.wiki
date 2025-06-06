@@ -1,4 +1,4 @@
-# MARVL-ROV: An Open-sourced Upgrade Schematic for the Low-cost BlueROV2 for the AI age.
+# MARVL-ROV: An Open-sourced Upgrade Schematic for the Low-cost BlueROV2 for edge AI applications.
 
 This is the Wiki for the MARVL-ROV project, a project by Multi-Agent Robotics Vision and Learning (MARVL) Lab under Dr. Malika Meghjani, Singapore University of Technology and Design (SUTD). 
 
