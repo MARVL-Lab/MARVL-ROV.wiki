@@ -1,6 +1,6 @@
 # MARVL-ROV: An Open-sourced Upgrade Schematic for the Low-cost BlueROV2 for edge AI applications.
 
-This is the Wiki for the MARVL-ROV project, a project by Multi-Agent Robotics Vision and Learning (MARVL) Lab under Dr. Malika Meghjani, Singapore University of Technology and Design (SUTD). 
+This is the Wiki for the MARVL-ROV project.
 
 The goal of this project is to make an open source design for an upgraded BlueROV2 underwater robot with AI edge computing capabilities using the NVIDIA Jetson Orin NX computer and available Blue Robotics components.
 
